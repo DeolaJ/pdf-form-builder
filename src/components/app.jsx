@@ -5,7 +5,6 @@ import Notifications from './notifications';
 import Header from './connect-header';
 import PdfView from './connect-pdfview';
 import ErrorBoundary from './layout/connect-layouts/connect-error-boundary';
-import Footer from './layout/footer';
 
 const App = () => (
     <>
@@ -55,7 +54,6 @@ const App = () => (
       >
         <Header />
         <PdfView />
-        {/* <Footer /> */}
       </ErrorBoundary>
     </>
 );
