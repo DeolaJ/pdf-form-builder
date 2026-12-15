@@ -90,3 +90,7 @@ See [docs/architecture.md](docs/architecture.md) for more on how the state is or
 | `npm run build` | Make a production build |
 | `npm start` | Serve the production build |
 | `npm run lint` | Run ESLint (Next.js core web vitals rules) |
+
+## License
+
+[MIT](LICENSE) © 2026 Adeola Adeyemo

@@ -3,6 +3,8 @@
   "version": "0.2.0",
   "private": true,
   "description": "Drag-and-drop builder for printable PDF forms, built with Next.js and react-pdf.",
+  "license": "MIT",
+  "author": "Adeola Adeyemo",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
